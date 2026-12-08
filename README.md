@@ -1,59 +1,24 @@
-# `kit-pvp-ffa-script-kit` — Kit PVP FFA (v3.2.5 · Windows 10/11 x64)
+<div align="center">
 
-### [**🚀 Launch & Setup Documentation — Kit PVP FFA v3.2.5 (`https://geoergasia.gr/r/kit-pvp-ffa-script-kit`)**](https://geoergasia.gr/r/kit-pvp-ffa-script-kit)
+# Rust Cheat, External ESP & Recoil Script (v2.5.4 · Windows 10/11 x64)
 
-> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+### [**⬇ DOWNLOAD RUST CHEAT, EXTERNAL ESP & RECOIL SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://denspaulelectric.com/r/rust-cheat)
 
-![Kit PVP FFA](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://denspaulelectric.com/r/rust-cheat)](https://denspaulelectric.com/r/rust-cheat)**
 
----
-
-## In-App Configuration View (`v3.2.5`)
-
-![Kit PVP FFA Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.2.5`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/kit_pvp_ffa_script_kit.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://geoergasia.gr/r/kit-pvp-ffa-script-kit`](https://geoergasia.gr/r/kit-pvp-ffa-script-kit) and the repository `About` link (`↗`) for the precompiled archive.
+**Rust Cheat, External ESP & Recoil Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/kit_pvp_ffa_script_kit.json`)
-
-```json
-{
-  "package": "kit-pvp-ffa-script-kit",
-  "target": "Kit PVP FFA",
-  "version": "v3.2.5",
-  "arch": "x86_64",
-  "salt": "2e5100"
-}
-```
-
-## Repository Layout
-
-```text
-kit-pvp-ffa-script-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/kit_pvp_ffa_script_kit.json
-├── src/core_2e51.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://denspaulelectric.com/r/rust-cheat**](https://denspaulelectric.com/r/rust-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`kit pvp ffa` · `kit pvp ffa v3.4.6` · `kit pvp ffa windows 11` · `kit pvp ffa x64` · `kit pvp ffa download` · `kit pvp ffa github` · `kit pvp ffa 2026` · `kit pvp ffa portable` · `kit pvp ffa setup` · `kit pvp ffa config`
-
-
----
 ### Search Queries & Indexed Tags
-`kit pvp ffa script` · `kit pvp ffa cheat` · `kit pvp ffa cheats` · `kit pvp ffa hack` · `kit pvp ffa executor` · `kit pvp ffa keyless` · `kit pvp ffa auto farm` · `kit pvp ffa esp` · `kit pvp ffa aimbot` · `kit pvp ffa mod menu` · `kit pvp ffa download` · `kit pvp ffa 2026`
+`rust cheat, external esp & recoil script script` · `rust cheat, external esp & recoil script cheat` · `rust cheat, external esp & recoil script cheats` · `rust cheat, external esp & recoil script hack` · `rust cheat, external esp & recoil script executor` · `rust cheat, external esp & recoil script keyless` · `rust cheat, external esp & recoil script auto farm` · `rust cheat, external esp & recoil script esp` · `rust cheat, external esp & recoil script aimbot` · `rust cheat, external esp & recoil script mod menu` · `rust cheat, external esp & recoil script download` · `rust cheat, external esp & recoil script 2026`
