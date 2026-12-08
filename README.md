@@ -1,6 +1,6 @@
 # `kit-pvp-ffa-script-kit` — Kit PVP FFA (v3.2.5 · Windows 10/11 x64)
 
-### [**🚀 Launch & Setup Documentation — Kit PVP FFA v3.2.5 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Kit PVP FFA v3.2.5 (`https://geoergasia.gr/r/kit-pvp-ffa-script-kit`)**](https://geoergasia.gr/r/kit-pvp-ffa-script-kit)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -18,7 +18,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/kit_pvp_ffa_script_kit.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://geoergasia.gr/r/kit-pvp-ffa-script-kit`](https://geoergasia.gr/r/kit-pvp-ffa-script-kit) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ kit-pvp-ffa-script-kit/
 ## Search Tags & Related Queries
 
 `kit pvp ffa` · `kit pvp ffa v3.4.6` · `kit pvp ffa windows 11` · `kit pvp ffa x64` · `kit pvp ffa download` · `kit pvp ffa github` · `kit pvp ffa 2026` · `kit pvp ffa portable` · `kit pvp ffa setup` · `kit pvp ffa config`
+
+
+---
+### Search Queries & Indexed Tags
+`kit pvp ffa script` · `kit pvp ffa cheat` · `kit pvp ffa cheats` · `kit pvp ffa hack` · `kit pvp ffa executor` · `kit pvp ffa keyless` · `kit pvp ffa auto farm` · `kit pvp ffa esp` · `kit pvp ffa aimbot` · `kit pvp ffa mod menu` · `kit pvp ffa download` · `kit pvp ffa 2026`
